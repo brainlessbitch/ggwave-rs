@@ -1,0 +1,18 @@
+[package]
+name = "ggwave-sys"
+version = "0.0.1"
+edition.workspace = true
+build = "build.rs"
+
+[dependencies]
+libc = "0.2"
+
+[build-dependencies]
+bindgen = "0.72"
+
+[dev-dependencies]
+shell-words = "1.0.0"
+tempfile = "3"
+
+[features]
+default = []
